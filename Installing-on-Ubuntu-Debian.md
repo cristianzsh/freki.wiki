@@ -2,7 +2,7 @@
 `$ sudo apt update && sudo apt upgrade -y`
 
 ### 2. Install the required software
-`$ sudo apt install git python3 python3-dev python3-pip python3-mysqldb python3-setuptools python3-virtualenv automake libfuzzy-dev libssl-dev libffi-dev mysql-server libmysqlclient-dev`
+`$ sudo apt install git python3 python3-dev python3-pip python3-mysqldb python3-setuptools python3-virtualenv automake libfuzzy-dev libssl-dev libffi-dev mariadb-server libmariadbclient-dev`
 
 ### 3. Create a database user for Freki
 ```
