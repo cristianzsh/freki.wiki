@@ -24,7 +24,7 @@ $ sudo mkdir /opt/freki
 $ sudo chown -R youruser:usergroup /opt/freki
 ```
 
-### 6. reate and start a new virtualenv
+### 6. Create and start a new virtualenv
 ```
 $ cd freki/freki
 $ virtualenv venv
